@@ -10,6 +10,7 @@ ROWS = [
     ("APP", "HUSH", "p/hush/", "PASSWORD MANAGER", "GESTOR DE CLAVES", "密码管理器"),
     ("APP", "COPAL", "p/copal/", "MEDIA SAVER", "GUARDA FOTOS Y VIDEO", "保存图片和视频"),
     ("APP", "JAY", "p/jay/", "TAB LINKS", "ENLACES DE PESTAÑAS", "标签页链接"),
+    ("APP", "AVOW", "p/avow/", "VOICE STUDIO", "ESTUDIO DE VOZ", "配音工作室"),
 ]
 LANGS = {
     "en": ("README.md", "FRONTEND ENGINEER", "CV", "EMAIL", "BRAND", "EN"),
