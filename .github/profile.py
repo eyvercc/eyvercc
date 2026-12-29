@@ -2,7 +2,7 @@
 import unicodedata
 from pathlib import Path
 
-SITE = "https://eyvercc.github.io/"
+SITE = "https://eyver.top/"
 # kind, name, path on the site, then its description in English, Spanish and Chinese
 ROWS = [
     ("WEB", "PORTFOLIO", "", "PERSONAL SITE", "SITIO PERSONAL", "个人网站"),
@@ -47,7 +47,7 @@ for i, (lang, (file, role, cv, mail, brand, cv_lang)) in enumerate(LANGS.items()
   <img src="./.github/banner-{lang}.png" alt="eyvercc" width="100%">
 </p>
 
-<p align="center"><samp><b>{fixed(role)}</b>{GAP}<a href="{SITE}">EYVERCC.GITHUB.IO</a></samp></p>
+<p align="center"><samp><b>{fixed(role)}</b>{GAP}<a href="{SITE}">EYVER.TOP</a></samp></p>
 
 <p align="center"><samp>
 {"<br>\n".join(rows)}
