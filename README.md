@@ -6,7 +6,7 @@
 
 <p align="center"><samp>
 <a href="https://eyver.top/">WEB&nbsp;00:&nbsp;PORTFOLIO</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;PERSONAL&nbsp;SITE<br>
-<a href="https://eyver.top/p/macos27/">APP&nbsp;01:&nbsp;MACOS27</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;GNOME&nbsp;MACOS&nbsp;LOOK<br>
+<a href="https://eyver.top/p/bisel/">APP&nbsp;01:&nbsp;BISEL</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;GNOME&nbsp;DESKTOP&nbsp;LOOK<br>
 <a href="https://eyver.top/p/hush/">APP&nbsp;02:&nbsp;HUSH</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;PASSWORD&nbsp;MANAGER<br>
 <a href="https://eyver.top/p/copal/">APP&nbsp;03:&nbsp;COPAL</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;MEDIA&nbsp;SAVER<br>
 <a href="https://eyver.top/p/jay/">APP&nbsp;04:&nbsp;JAY</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;TAB&nbsp;LINKS

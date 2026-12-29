@@ -6,7 +6,7 @@ SITE = "https://eyver.top/"
 # kind, name, path on the site, then its description in English, Spanish and Chinese
 ROWS = [
     ("WEB", "PORTFOLIO", "", "PERSONAL SITE", "SITIO PERSONAL", "个人网站"),
-    ("APP", "MACOS27", "p/macos27/", "GNOME MACOS LOOK", "GNOME ESTILO MACOS", "GNOME 桌面美化"),
+    ("APP", "BISEL", "p/bisel/", "GNOME DESKTOP LOOK", "ASPECTO PARA GNOME", "GNOME 桌面美化"),
     ("APP", "HUSH", "p/hush/", "PASSWORD MANAGER", "GESTOR DE CLAVES", "密码管理器"),
     ("APP", "COPAL", "p/copal/", "MEDIA SAVER", "GUARDA FOTOS Y VIDEO", "保存图片和视频"),
     ("APP", "JAY", "p/jay/", "TAB LINKS", "ENLACES DE PESTAÑAS", "标签页链接"),

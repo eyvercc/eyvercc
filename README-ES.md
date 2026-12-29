@@ -6,7 +6,7 @@
 
 <p align="center"><samp>
 <a href="https://eyver.top/">WEB&nbsp;00:&nbsp;PORTFOLIO</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;SITIO&nbsp;PERSONAL<br>
-<a href="https://eyver.top/p/macos27/">APP&nbsp;01:&nbsp;MACOS27</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;GNOME&nbsp;ESTILO&nbsp;MACOS<br>
+<a href="https://eyver.top/p/bisel/">APP&nbsp;01:&nbsp;BISEL</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ASPECTO&nbsp;PARA&nbsp;GNOME<br>
 <a href="https://eyver.top/p/hush/">APP&nbsp;02:&nbsp;HUSH</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;GESTOR&nbsp;DE&nbsp;CLAVES<br>
 <a href="https://eyver.top/p/copal/">APP&nbsp;03:&nbsp;COPAL</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;GUARDA&nbsp;FOTOS&nbsp;Y&nbsp;VIDEO<br>
 <a href="https://eyver.top/p/jay/">APP&nbsp;04:&nbsp;JAY</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ENLACES&nbsp;DE&nbsp;PESTAÑAS
