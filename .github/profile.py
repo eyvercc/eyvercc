@@ -7,9 +7,9 @@ SITE = "https://eyver.top/"
 ROWS = [
     ("WEB", "PORTFOLIO", "", "PERSONAL SITE", "SITIO PERSONAL", "个人网站"),
     ("APP", "MACOS27", "p/macos27/", "GNOME MACOS LOOK", "GNOME ESTILO MACOS", "GNOME 桌面美化"),
-    ("APP", "HUSH", "hush/", "PASSWORD MANAGER", "GESTOR DE CLAVES", "密码管理器"),
-    ("APP", "COPAL", "copal/", "MEDIA SAVER", "GUARDA FOTOS Y VIDEO", "保存图片和视频"),
-    ("APP", "JAY", "jay/", "TAB LINKS", "ENLACES DE PESTAÑAS", "标签页链接"),
+    ("APP", "HUSH", "p/hush/", "PASSWORD MANAGER", "GESTOR DE CLAVES", "密码管理器"),
+    ("APP", "COPAL", "p/copal/", "MEDIA SAVER", "GUARDA FOTOS Y VIDEO", "保存图片和视频"),
+    ("APP", "JAY", "p/jay/", "TAB LINKS", "ENLACES DE PESTAÑAS", "标签页链接"),
 ]
 LANGS = {
     "en": ("README.md", "FRONTEND ENGINEER", "CV", "EMAIL", "BRAND", "EN"),
